@@ -1,0 +1,14 @@
+{
+  "group_id": "GRP-06",
+  "member_id": "M1",
+  "student_id": "3324600007",
+  "student_name": "Sovia Wahyuningtyas",
+  "dataset_canonical_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
+  "reports": [
+    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\INDIVIDUAL-SUMMARY.md",
+    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C01-FAULT-DIAGNOSIS\\diagnosis_report.md",
+    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C02-PIPELINE-RECOVERY\\recovery_log.md",
+    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C03-DATA-QUALITY-TRADEOFF\\tradeoff_analysis.md",
+    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C04-REPRODUCIBILITY\\reproducibility_report.md"
+  ]
+}

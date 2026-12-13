@@ -47,10 +47,10 @@
     "max_staleness_seconds": 86400,
     "batch_reference_time": "2026-11-27T20:00:00Z"
   },
-  "execution_started_at": "2026-12-04T02:21:32Z",
-  "execution_completed_at": "2026-12-04T02:21:32Z",
+  "execution_started_at": "2026-12-13T19:29:22Z",
+  "execution_completed_at": "2026-12-13T19:29:22Z",
   "output_locations": {
-    "input_dataset": "UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+    "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
     "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C02-PIPELINE-RECOVERY\\work\\GRP-06\\SCN-E0-BASE\\run_04\\ground_truth_manifest.json",
     "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C02-PIPELINE-RECOVERY\\work\\GRP-06\\SCN-E0-BASE\\run_04\\injected_dataset.json",
     "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C02-PIPELINE-RECOVERY\\work\\GRP-06\\SCN-E0-BASE\\run_04\\valid_output.json",
@@ -62,11 +62,11 @@
   "valid_records": 500,
   "invalid_records": 0,
   "quarantine_rate_percent": 0.0,
-  "processing_duration_seconds": 0.452636,
-  "per_record_latency_ms": 0.905272,
+  "processing_duration_seconds": 0.009033,
+  "per_record_latency_ms": 0.018066,
   "ingestion_timestamps": {
-    "started_at": "2026-12-04T02:21:32Z",
-    "completed_at": "2026-12-04T02:21:32Z"
+    "started_at": "2026-12-13T19:29:22Z",
+    "completed_at": "2026-12-13T19:29:22Z"
   },
   "event_timestamps": {
     "min_event_ts": "2026-11-27T07:00:19Z",
@@ -234,13 +234,13 @@
     "group_id": "GRP-06",
     "member_id": "M1",
     "machine_id": "HOST-8332df50a8",
-    "execution_id": "EXEC-GRP-06-VAL-SCN-E0-BASE-R04-M1-20261204T022131",
+    "execution_id": "EXEC-GRP-06-VAL-SCN-E0-BASE-R04-M1-20261213T192922",
     "execution_mode": "validation",
     "scenario_id": "SCN-E0-BASE",
     "repetition": 4,
     "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
     "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-    "execution_timestamp": "2026-12-04T02:21:31Z",
+    "execution_timestamp": "2026-12-13T19:29:22Z",
     "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
     "execution_status": "COMPLETED"
   }

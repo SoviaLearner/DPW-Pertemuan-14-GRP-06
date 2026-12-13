@@ -1,11 +1,11 @@
 ﻿{
     "status":  "PASS",
     "onboarding_classification":  "READY_WITH_LIMITATION",
-    "timestamp_utc":  "2026-12-04T02:20:23Z",
+    "timestamp_utc":  "2026-12-13T19:29:19Z",
     "group_id":  "GRP-06",
     "dataset_id":  "DS-GRP-06",
     "group_date":  "2026-11-27",
-    "disk_free_gb":  23.35,
+    "disk_free_gb":  0.79,
     "locked_checksums":  {
                              "UAS-DATA-QUALITY/config/uas_locked_matrix.json":  "264449bb0310f559be200697b089064177bdb7f5c36a0a91382a6635b345bd8b",
                              "experiments/configs/experiment_matrix.json":  "cf06ec774f41582a7cc9f186455bd1dd7b91741fc2bcf469f2a59f803a0f0f69",
@@ -21,11 +21,11 @@
                            },
     "docker_status":  "ACTIVE_CONTAINERS=13",
     "airflow_api_status":  "HEALTHY",
-    "dbt_runtime_status":  "MISSING_DBT_RUNTIME",
-    "experiment_db_status":  "MISSING_WAREHOUSE_EXP_DB",
+    "dbt_runtime_status":  "READY",
+    "experiment_db_status":  "READY (warehouse_exp_db)",
     "pipeline_capabilities":  {
                                   "validation_mode":  "READY",
                                   "quality_analysis":  "READY",
-                                  "fullstack_mode":  "NOT_READY"
+                                  "fullstack_mode":  "READY"
                               }
 }
