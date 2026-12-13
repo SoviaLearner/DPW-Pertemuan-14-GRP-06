@@ -16,6 +16,21 @@ param (
 
 $ErrorActionPreference = "Stop"
 
+function Get-TextSha256 {
+    param ([string]$Path)
+
+    $bytes = [System.IO.File]::ReadAllBytes($Path)
+    $text = [System.Text.Encoding]::UTF8.GetString($bytes)
+    $normalized = $text.Replace("`r`n", "`n").Replace("`r", "`n")
+    $normalizedBytes = [System.Text.Encoding]::UTF8.GetBytes($normalized)
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    try {
+        return ([System.BitConverter]::ToString($sha.ComputeHash($normalizedBytes)) -replace "-", "").ToLower()
+    } finally {
+        $sha.Dispose()
+    }
+}
+
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $UasRoot = Split-Path -Parent $ScriptDir
 $RepoRoot = Split-Path -Parent $UasRoot
@@ -73,7 +88,11 @@ foreach ($line in (Get-Content -Path $checksumFile -Encoding UTF8)) {
         $checksumFailures += "Missing locked file: $relPath"
         continue
     }
-    $actualHash = (Get-FileHash -Path $fullPath -Algorithm SHA256).Hash.ToLower()
+    if ([System.IO.Path]::GetExtension($fullPath).ToLower() -eq ".json") {
+        $actualHash = Get-TextSha256 -Path $fullPath
+    } else {
+        $actualHash = (Get-FileHash -Path $fullPath -Algorithm SHA256).Hash.ToLower()
+    }
     $verifiedChecksums[$relPath] = $actualHash
     if ($actualHash -ne $expectedHash) {
         $checksumFailures += "Hash mismatch for $relPath (expected=$expectedHash, actual=$actualHash)"
