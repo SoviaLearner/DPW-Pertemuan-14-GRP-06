@@ -1,0 +1,7 @@
+[2026-12-13T15:31:56Z] START GRP-06-SCN-E1-ACC run=2 batch_id=BATCH-GRP-06-SCN-E1-ACC-R02
+  dataset_id=DS-GRP-06 canonical_sha256=8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42 generation_seed=202601
+  fault_injection_seed=3742269793 reference_time=2026-11-27T20:00:00Z (derived_from_dataset_date(2026-11-27T20:00:00Z))
+  resume_check=run_not_started
+  injected: output_count=500 omitted=0 by_type={"E1_SEMANTIC_UNKNOWN_ITEM": 17, "E1_INVALID_ENUM": 13, "E1_SEMANTIC_PRICE_MISMATCH": 9, "E1_ARITHMETIC_TOTAL_MISMATCH": 17, "E1_OUT_OF_RANGE_QTY": 19}
+  metrics: valid=451 quar=49 conservation=True evaluation_valid=True status=COMPLETED
+[2026-12-13T15:31:57Z] END COMPLETED
