@@ -92,7 +92,7 @@ $serviceChecks = @(
     @{ Key = "airflow-dag";   Name = "Airflow DAG Processor"; Type = "container"; Container = "airflow-dag-processor" },
     @{ Key = "airflow-trig";  Name = "Airflow Triggerer";     Type = "container"; Container = "airflow-triggerer" },
     @{ Key = "webhook";       Name = "Webhook Receiver";      Type = "http"; Url = "http://localhost:5001/health" },
-    @{ Key = "gitea";         Name = "Gitea";                 Type = "http"; Url = "http://localhost:3001/api/healthz" },
+    @{ Key = "gitea";         Name = "Gitea";                 Type = "http"; Url = "http://localhost:3005/api/healthz" },
     @{ Key = "gitea-runner";  Name = "Gitea Runner";          Type = "container"; Container = "act_runner" }
 )
 
@@ -164,7 +164,7 @@ if ($allPass) {
     Write-Host ""
     Write-Host "Dashboard:" -ForegroundColor Yellow
     Write-Host "Airflow : http://localhost:8080"
-    Write-Host "Gitea   : http://localhost:3001"
+    Write-Host "Gitea   : http://localhost:3005"
     Write-Host "Spark   : http://localhost:8081"
     Write-Host "MinIO   : http://localhost:9001"
     Write-Host "Mock API: http://localhost:8000"

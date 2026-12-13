@@ -191,7 +191,7 @@ if ($CheckDocker -or $RequireFullStackReady) {
         $prevEap = $ErrorActionPreference
         $ErrorActionPreference = "Continue"
         try {
-            $dbtOut = & docker compose -f (Join-Path $RepoRoot "docker-compose.yml") exec -T airflow-scheduler bash -c "if [ -x /home/airflow/.local/bin/dbt ]; then /home/airflow/.local/bin/dbt --version 2>/dev/null | head -n 3; elif command -v dbt >/dev/null 2>&1; then dbt --version 2>/dev/null | head -n 3; else exit 127; fi" 2>$null
+            $dbtOut = & docker-compose -f (Join-Path $RepoRoot "docker-compose.yml") exec -T airflow-scheduler bash -c "if [ -x /home/airflow/.local/bin/dbt ]; then /home/airflow/.local/bin/dbt --version 2>/dev/null | head -n 3; elif command -v dbt >/dev/null 2>&1; then dbt --version 2>/dev/null | head -n 3; else exit 127; fi" 2>$null
             $dbtExit = $LASTEXITCODE
         } finally {
             $ErrorActionPreference = $prevEap
@@ -202,7 +202,7 @@ if ($CheckDocker -or $RequireFullStackReady) {
         } else {
             $dbtStatus = "MISSING_DBT_RUNTIME"
             Write-Host "[WARN] Toolchain dbt TIDAK ditemukan di container airflow-scheduler!" -ForegroundColor Yellow
-            Write-Host "       Recovery aman (tanpa rebuild image): docker compose exec -T airflow-scheduler uv tool install --with dbt-postgres dbt-core --python 3.12" -ForegroundColor DarkYellow
+            Write-Host "       Recovery aman (tanpa rebuild image): docker-compose exec -T airflow-scheduler uv tool install --with dbt-postgres dbt-core --python 3.12" -ForegroundColor DarkYellow
             if ($RequireFullStackReady) {
                 Write-Host "[FAIL] Full-Stack Mode membutuhkan dbt di airflow-scheduler." -ForegroundColor Red
                 exit 1
@@ -213,7 +213,7 @@ if ($CheckDocker -or $RequireFullStackReady) {
         $prevEap = $ErrorActionPreference
         $ErrorActionPreference = "Continue"
         try {
-            $dbCheck = & docker compose -f (Join-Path $RepoRoot "docker-compose.yml") exec -T postgres psql -U warehouse_user -d warehouse_exp_db -t -A -c "SELECT 1;" 2>$null
+            $dbCheck = & docker-compose -f (Join-Path $RepoRoot "docker-compose.yml") exec -T postgres psql -U warehouse_user -d warehouse_exp_db -t -A -c "SELECT 1;" 2>$null
             $dbExit = $LASTEXITCODE
         } finally {
             $ErrorActionPreference = $prevEap
