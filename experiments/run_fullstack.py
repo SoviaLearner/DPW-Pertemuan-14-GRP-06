@@ -427,7 +427,9 @@ def run_fullstack_matrix(
     resume: bool = False,
     force: bool = False,
     dry_run: bool = False,
-    dag_timeout_seconds: int = 420,
+    # Spark startup plus Delta/MinIO/PostgreSQL stages can exceed 15 minutes
+    # on the single-core Docker worker used by the UAS environment.
+    dag_timeout_seconds: int = 2400,
     member_id: Optional[str] = None,
     machine_id: Optional[str] = None,
     run_numbers: Optional[List[int]] = None,
@@ -968,7 +970,7 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--timeout-seconds", default=420, type=int)
+    parser.add_argument("--timeout-seconds", default=2400, type=int)
     parser.add_argument("--member-id", default=None)
     parser.add_argument("--machine-id", default=None)
     parser.add_argument("--run-numbers", default=None)
