@@ -15,7 +15,7 @@ import logging
 import os
 import subprocess
 import sys
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
 logging.basicConfig(
@@ -216,7 +216,8 @@ class SparkRunnerHandler(BaseHTTPRequestHandler):
 
 def main():
     server_address = (HOST, PORT)
-    httpd = HTTPServer(server_address, SparkRunnerHandler)
+    # Keep health/status requests responsive while a Spark job is running.
+    httpd = ThreadingHTTPServer(server_address, SparkRunnerHandler)
     logger.info("Starting Spark Job Runner daemon on %s:%d...", HOST, PORT)
     try:
         httpd.serve_forever()
