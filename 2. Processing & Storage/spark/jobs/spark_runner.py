@@ -170,7 +170,6 @@ class SparkRunnerHandler(BaseHTTPRequestHandler):
         warehouse_cmd = [
             "/opt/spark/bin/spark-submit",
             "--master", SPARK_MASTER_URL,
-            "--packages", "io.delta:delta-spark_2.12:3.1.0,org.apache.hadoop:hadoop-aws:3.3.4,org.postgresql:postgresql:42.6.0",
             "/opt/spark/jobs/load_silver_to_warehouse.py",
             "--silver-path", silver_path,
             "--target-table", target_table,
