@@ -68,7 +68,9 @@ AIRFLOW_BASE_URL = "http://localhost:8080"
 MINIO_HOST_URL = "http://localhost:9000"
 MINIO_BUCKET = "campusflow"
 POSTGRES_HOST = "localhost"
-POSTGRES_PORT = 5432
+# The Docker PostgreSQL service remains on 5432 internally, while the host
+# mapping uses 55432 to avoid colliding with a local Windows PostgreSQL.
+POSTGRES_PORT = 55432
 DAG_ID = "campusflow_canteen_e2e_dag"
 EXPERIMENT_DB_NAME = "warehouse_exp_db"
 

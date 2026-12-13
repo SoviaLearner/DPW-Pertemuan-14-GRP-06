@@ -606,15 +606,21 @@ def validate_data_contract(**context) -> Dict[str, Any]:
     }
 
 
-def branch_validation_decision(**context) -> str:
+def branch_validation_decision(**context) -> str | list[str]:
     """Stage 4: Branch execution based on data contract validation result."""
     ti = context["ti"]
     val_meta = ti.xcom_pull(task_ids="validate_data_contract")
     status = val_meta.get("status", "VALID") if val_meta else "VALID"
 
     if status == "VALID":
-        logger.info("Data contract validation PASSED. Proceeding to stage_and_write_raw_data.")
-        return "stage_and_write_raw_data"
+        logger.info(
+            "Data contract validation PASSED. Proceeding with the valid path; "
+            "invalid-path tasks will complete as no-ops."
+        )
+        # Keep both visual branches green for a valid run. The invalid-path
+        # callables guard themselves and do not quarantine or send an alert
+        # when validation passed.
+        return ["stage_and_write_raw_data", "reject_invalid_data"]
     else:
         logger.warning("Data contract validation FAILED (status=%s). Routing to reject_invalid_data.", status)
         return "reject_invalid_data"
@@ -909,6 +915,19 @@ def reject_invalid_data(**context) -> Dict[str, Any]:
     ti = context["ti"]
     init_meta = ti.xcom_pull(task_ids="init_pipeline_run") or {}
     val_meta = ti.xcom_pull(task_ids="validate_data_contract") or {}
+    validation_status = val_meta.get("status", "VALID")
+
+    if validation_status == "VALID":
+        logger.info(
+            "Validation passed; reject_invalid_data completed as a no-op "
+            "to keep the invalid branch visibly successful."
+        )
+        return {
+            "action": "NO_OP_VALID_BRANCH",
+            "status": "NOT_REQUIRED",
+            "pipeline_result": "SUCCESS",
+        }
+
     batch_id = val_meta.get("batch_id", "BATCH-UNKNOWN")
     quarantine_path = val_meta.get("quarantine_path")
     error_rate = val_meta.get("error_rate_percent", 0.0)
@@ -960,6 +979,19 @@ def send_validation_webhook_alert(**context) -> Dict[str, Any]:
     ti = context["ti"]
     init_meta = ti.xcom_pull(task_ids="init_pipeline_run") or {}
     val_meta = ti.xcom_pull(task_ids="validate_data_contract") or {}
+    validation_status = val_meta.get("status", "VALID")
+
+    if validation_status == "VALID":
+        logger.info(
+            "Validation passed; send_validation_webhook_alert completed as a "
+            "no-op and no alert was sent."
+        )
+        return {
+            "alert_delivered": False,
+            "status": "NOT_REQUIRED",
+            "reason": "validation_passed",
+        }
+
     batch_id = val_meta.get("batch_id", "BATCH-UNKNOWN")
     error_rate = val_meta.get("error_rate_percent", 0.0)
     quarantine_path = val_meta.get("quarantine_path", "N/A")

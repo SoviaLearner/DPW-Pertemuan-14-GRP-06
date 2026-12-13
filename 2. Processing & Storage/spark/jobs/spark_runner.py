@@ -15,7 +15,7 @@ import logging
 import os
 import subprocess
 import sys
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
 logging.basicConfig(
@@ -34,11 +34,18 @@ POSTGRES_HOST = os.getenv("POSTGRES_HOST", "postgres")
 def run_spark_command(cmd_args: list) -> tuple:
     """Execute a spark-submit command and capture output."""
     logger.info("Executing: %s", " ".join(cmd_args))
+    # The Spark base image does not ship the Delta Python bindings. Keep the
+    # small, no-dependency wheel in the runtime cache and expose it to driver
+    # processes without rebuilding the image.
+    env = os.environ.copy()
+    delta_python = "/tmp/delta_python"
+    env["PYTHONPATH"] = delta_python + os.pathsep + env.get("PYTHONPATH", "")
     proc = subprocess.run(
         cmd_args,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
+        env=env,
     )
     logger.info("Exit code: %d", proc.returncode)
     return proc.returncode, proc.stdout
@@ -170,7 +177,6 @@ class SparkRunnerHandler(BaseHTTPRequestHandler):
         warehouse_cmd = [
             "/opt/spark/bin/spark-submit",
             "--master", SPARK_MASTER_URL,
-            "--packages", "io.delta:delta-spark_2.12:3.1.0,org.apache.hadoop:hadoop-aws:3.3.4,org.postgresql:postgresql:42.6.0",
             "/opt/spark/jobs/load_silver_to_warehouse.py",
             "--silver-path", silver_path,
             "--target-table", target_table,
@@ -216,7 +222,8 @@ class SparkRunnerHandler(BaseHTTPRequestHandler):
 
 def main():
     server_address = (HOST, PORT)
-    httpd = HTTPServer(server_address, SparkRunnerHandler)
+    # Keep health/status requests responsive while a Spark job is running.
+    httpd = ThreadingHTTPServer(server_address, SparkRunnerHandler)
     logger.info("Starting Spark Job Runner daemon on %s:%d...", HOST, PORT)
     try:
         httpd.serve_forever()
