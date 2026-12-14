@@ -38,7 +38,7 @@
       "batch_id": "FS-BATCH-GRP-06-SCN-E2-COMP-R01",
       "status": "COMPLETED",
       "branch_decision": "INVALID",
-      "dag_run_id": "fs_GRP-06_SCN-E2-COMP_r01_20261213T164135",
+      "dag_run_id": "fs_GRP-06_SCN-E2-COMP_r01_20261214T232531",
       "run_dir": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01"
     }
   ],

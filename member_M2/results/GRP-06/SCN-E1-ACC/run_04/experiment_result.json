@@ -47,8 +47,8 @@
     "max_staleness_seconds": 86400,
     "batch_reference_time": "2026-11-27T20:00:00Z"
   },
-  "execution_started_at": "2026-12-13T16:20:15Z",
-  "execution_completed_at": "2026-12-13T16:20:15Z",
+  "execution_started_at": "2026-12-14T23:23:20Z",
+  "execution_completed_at": "2026-12-14T23:23:20Z",
   "output_locations": {
     "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
     "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\ground_truth_manifest.json",
@@ -62,11 +62,11 @@
   "valid_records": 462,
   "invalid_records": 38,
   "quarantine_rate_percent": 7.6,
-  "processing_duration_seconds": 0.004668,
-  "per_record_latency_ms": 0.009336,
+  "processing_duration_seconds": 0.004433,
+  "per_record_latency_ms": 0.008866,
   "ingestion_timestamps": {
-    "started_at": "2026-12-13T16:20:15Z",
-    "completed_at": "2026-12-13T16:20:15Z"
+    "started_at": "2026-12-14T23:23:20Z",
+    "completed_at": "2026-12-14T23:23:20Z"
   },
   "event_timestamps": {
     "min_event_ts": "2026-11-27T07:00:19Z",
@@ -568,13 +568,13 @@
     "group_id": "GRP-06",
     "member_id": "M2",
     "machine_id": "HOST-e0523e3a18",
-    "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R04-M2-20261213T162015",
+    "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R04-M2-20261214T232320",
     "execution_mode": "validation",
     "scenario_id": "SCN-E1-ACC",
     "repetition": 4,
     "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-    "experiment_matrix_checksum": "cf06ec774f41582a7cc9f186455bd1dd7b91741fc2bcf469f2a59f803a0f0f69",
-    "execution_timestamp": "2026-12-13T16:20:15Z",
+    "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
+    "execution_timestamp": "2026-12-14T23:23:20Z",
     "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
     "execution_status": "COMPLETED"
   }
