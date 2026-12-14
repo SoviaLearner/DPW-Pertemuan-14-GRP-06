@@ -1,0 +1,134 @@
+{
+  "batch_id": "FS-BATCH-GRP-06-SCN-E3-CONS-R01",
+  "output_namespace": "experiments/fullstack/GRP-06/SCN-E3-CONS/run_01",
+  "dag_id": "campusflow_canteen_e2e_dag",
+  "dag_run_id": "fs_GRP-06_SCN-E3-CONS_r01_20261214T153726",
+  "airflow_state": "success",
+  "airflow_duration_seconds": 394.303,
+  "task_instances": {
+    "init_pipeline_run": {
+      "state": "success",
+      "duration": 1.088247,
+      "try_number": 1
+    },
+    "extract_batch_sources": {
+      "state": "success",
+      "duration": 1.929828,
+      "try_number": 1
+    },
+    "consume_streaming_events": {
+      "state": "success",
+      "duration": 1.74046,
+      "try_number": 1
+    },
+    "validate_data_contract": {
+      "state": "success",
+      "duration": 1.416062,
+      "try_number": 1
+    },
+    "branch_validation_decision": {
+      "state": "success",
+      "duration": 2.441644,
+      "try_number": 1
+    },
+    "stage_and_write_raw_data": {
+      "state": "success",
+      "duration": 1.887144,
+      "try_number": 1
+    },
+    "run_spark_transformations": {
+      "state": "success",
+      "duration": 323.65571,
+      "try_number": 1
+    },
+    "execute_dbt_models": {
+      "state": "success",
+      "duration": 23.332239,
+      "try_number": 1
+    },
+    "run_data_quality_checks": {
+      "state": "success",
+      "duration": 20.7116,
+      "try_number": 1
+    },
+    "publish_pipeline_metrics": {
+      "state": "success",
+      "duration": 1.794003,
+      "try_number": 1
+    },
+    "pipeline_success": {
+      "state": "success",
+      "duration": 0.0,
+      "try_number": 1
+    },
+    "reject_invalid_data": {
+      "state": "skipped",
+      "duration": null,
+      "try_number": 0
+    },
+    "send_validation_webhook_alert": {
+      "state": "skipped",
+      "duration": 0.0,
+      "try_number": 0
+    }
+  },
+  "minio_paths": {
+    "input": "s3://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/input/FS-BATCH-GRP-06-SCN-E3-CONS-R01_input.json",
+    "valid": "s3://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/raw/validated/FS-BATCH-GRP-06-SCN-E3-CONS-R01_valid.json",
+    "quarantine": "s3://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/quarantine/invalid_transactions/FS-BATCH-GRP-06-SCN-E3-CONS-R01_quarantined.json",
+    "metrics": "s3://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/metrics/FS-BATCH-GRP-06-SCN-E3-CONS-R01_metrics.json",
+    "bronze_delta": "s3a://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions",
+    "silver_delta": "s3a://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/delta/silver_canteen_transactions"
+  },
+  "latest_bronze_commit": "experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions/_delta_log/00000000000000000000.json",
+  "latest_silver_commit": "experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/delta/silver_canteen_transactions/_delta_log/00000000000000000003.json",
+  "spark_steps": [
+    {
+      "step": "ingest_to_bronze",
+      "returncode": 0,
+      "output_tail": "26/12/14 15:39:16 INFO DAGScheduler: ResultStage 6 (count at <unknown>:0) finished in 0.189 s\n26/12/14 15:39:16 INFO DAGScheduler: Job 4 is finished. Cancelling potential speculative or zombie tasks for this job\n26/12/14 15:39:16 INFO TaskSchedulerImpl: Killing all running tasks in stage 6: Stage finished\n26/12/14 15:39:16 INFO DAGScheduler: Job 4 finished: count at <unknown>:0, took 0.194952 s\n IDEMPOTENCY TRIGGERED: Batch 'FS-BATCH-GRP-06-SCN-E3-CONS-R01' has already been ingested into s3a://campusflow/experiments/fullstack/GRP-06/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions.\n Skipping duplicate append to guarantee idempotent ingestion.\n Job finished successfully with exit code 0.\n26/12/14 15:39:16 INFO SparkContext: Invoking stop() from shutdown hook\n26/12/14 15:39:16 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/12/14 15:39:16 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040\n26/12/14 15:39:16 INFO StandaloneSchedulerBackend: Shutting down all executors\n26/12/14 15:39:16 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down\n26/12/14 15:39:16 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/12/14 15:39:16 INFO MemoryStore: MemoryStore cleared\n26/12/14 15:39:16 INFO BlockManager: BlockManager stopped\n26/12/14 15:39:16 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/12/14 15:39:16 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/12/14 15:39:16 INFO SparkContext: Successfully stopped SparkContext\n26/12/14 15:39:16 INFO ShutdownHookManager: Shutdown hook called\n26/12/14 15:39:16 INFO ShutdownHookManager: Deleting directory /tmp/spark-7a337904-970c-43c1-9e9f-fb423342abed/pyspark-b2e258bb-99fd-4e0c-a31b-267d93eec570\n26/12/14 15:39:16 INFO ShutdownHookManager: Deleting directory /tmp/spark-1d419047-84e9-4b76-82b7-7d015b70cfb9\n26/12/14 15:39:16 INFO ShutdownHookManager: Deleting directory /tmp/spark-7a337904-970c-43c1-9e9f-fb423342abed\n26/12/14 15:39:16 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...\n26/12/14 15:39:16 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.\n26/12/14 15:39:16 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete."
+    },
+    {
+      "step": "transform_to_silver",
+      "returncode": 0,
+      "output_tail": "26/12/14 15:41:38 INFO BlockManagerInfo: Removed broadcast_46_piece0 on spark-master:39111 in memory (size: 163.6 KiB, free: 434.2 MiB)\n26/12/14 15:41:38 INFO BlockManagerInfo: Removed broadcast_46_piece0 on 172.28.0.5:40491 in memory (size: 163.6 KiB, free: 434.3 MiB)\n26/12/14 15:41:38 INFO CodeGenerator: Code generated in 50.032897 ms\n Latest Silver Version      : 3 (MERGE)\n======================================================================\n JOB COMPLETED: transform_to_silver.py finished successfully (0)\n======================================================================\n26/12/14 15:41:38 INFO SparkContext: Invoking stop() from shutdown hook\n26/12/14 15:41:38 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/12/14 15:41:38 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040\n26/12/14 15:41:38 INFO StandaloneSchedulerBackend: Shutting down all executors\n26/12/14 15:41:38 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down\n26/12/14 15:41:38 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/12/14 15:41:38 INFO MemoryStore: MemoryStore cleared\n26/12/14 15:41:38 INFO BlockManager: BlockManager stopped\n26/12/14 15:41:38 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/12/14 15:41:38 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/12/14 15:41:39 INFO SparkContext: Successfully stopped SparkContext\n26/12/14 15:41:39 INFO ShutdownHookManager: Shutdown hook called\n26/12/14 15:41:39 INFO ShutdownHookManager: Deleting directory /tmp/spark-aa1bd4a4-4e7b-4aeb-b118-a9d58600370f\n26/12/14 15:41:39 INFO ShutdownHookManager: Deleting directory /tmp/spark-aa1bd4a4-4e7b-4aeb-b118-a9d58600370f/pyspark-206533b3-83b5-4a0d-8d0a-25d61f8f1c7a\n26/12/14 15:41:39 INFO ShutdownHookManager: Deleting directory /tmp/spark-562be891-a092-47f6-a072-42a09fe1010e\n26/12/14 15:41:39 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...\n26/12/14 15:41:39 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.\n26/12/14 15:41:39 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete."
+    },
+    {
+      "step": "load_silver_to_warehouse",
+      "returncode": 0,
+      "output_tail": "   Source Silver Rows Read : 445\n   Rows Staged             : 445\n   Target Rows Before Load : 0\n   Target Rows After Load  : 445\n   Net New Rows Inserted   : 445\n   Execution Status        : SUCCESS (0)\n===========================================================================\n26/12/14 15:43:07 INFO SparkContext: Invoking stop() from shutdown hook\n26/12/14 15:43:07 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/12/14 15:43:07 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040\n26/12/14 15:43:07 INFO StandaloneSchedulerBackend: Shutting down all executors\n26/12/14 15:43:07 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down\n26/12/14 15:43:07 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/12/14 15:43:07 INFO MemoryStore: MemoryStore cleared\n26/12/14 15:43:07 INFO BlockManager: BlockManager stopped\n26/12/14 15:43:07 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/12/14 15:43:07 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/12/14 15:43:07 INFO SparkContext: Successfully stopped SparkContext\n26/12/14 15:43:07 INFO ShutdownHookManager: Shutdown hook called\n26/12/14 15:43:07 INFO ShutdownHookManager: Deleting directory /tmp/spark-090e3265-ed98-4cfd-85b2-839bafe124d1/pyspark-c07d4a7f-f0fc-4f79-b454-48a3c2256297\n26/12/14 15:43:07 INFO ShutdownHookManager: Deleting directory /tmp/spark-f4560dc4-66a8-496b-b21d-8bf86afa972f\n26/12/14 15:43:07 INFO ShutdownHookManager: Deleting directory /tmp/spark-090e3265-ed98-4cfd-85b2-839bafe124d1\n26/12/14 15:43:07 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...\n26/12/14 15:43:07 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.\n26/12/14 15:43:07 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete."
+    }
+  ],
+  "dbt_test_evidence": {
+    "batch_id": "FS-BATCH-GRP-06-SCN-E3-CONS-R01",
+    "db_name": "warehouse_exp_db",
+    "returncode": 0,
+    "summary": {
+      "total": 57,
+      "pass": 57,
+      "fail": 0,
+      "error": 0,
+      "warn": 0,
+      "skipped": 0,
+      "failed_nodes": []
+    },
+    "stdout_tail": "\u001b[0m15:43:51  47 of 57 START test source_unique_staging_stg_canteen_transactions_transaction_id  [RUN]\n\u001b[0m15:43:51  48 of 57 START test unique_dim_canteen_stalls_canteen_stall_id ................. [RUN]\n\u001b[0m15:43:51  45 of 57 PASS relationships_fct_canteen_transactions_student_key__student_key__ref_dim_students_  [\u001b[32mPASS\u001b[0m in 0.39s]\n\u001b[0m15:43:51  46 of 57 PASS source_not_null_staging_stg_canteen_transactions_transaction_id .. [\u001b[32mPASS\u001b[0m in 0.27s]\n\u001b[0m15:43:52  49 of 57 START test unique_dim_canteen_stalls_stall_key ........................ [RUN]\n\u001b[0m15:43:52  50 of 57 START test unique_dim_date_date_key ................................... [RUN]\n\u001b[0m15:43:52  47 of 57 PASS source_unique_staging_stg_canteen_transactions_transaction_id .... [\u001b[32mPASS\u001b[0m in 0.37s]\n\u001b[0m15:43:52  48 of 57 PASS unique_dim_canteen_stalls_canteen_stall_id ....................... [\u001b[32mPASS\u001b[0m in 0.33s]\n\u001b[0m15:43:52  51 of 57 START test unique_dim_payment_methods_payment_method_code ............. [RUN]\n\u001b[0m15:43:52  52 of 57 START test unique_dim_payment_methods_payment_method_key .............. [RUN]\n\u001b[0m15:43:52  50 of 57 PASS unique_dim_date_date_key ......................................... [\u001b[32mPASS\u001b[0m in 0.32s]\n\u001b[0m15:43:52  49 of 57 PASS unique_dim_canteen_stalls_stall_key .............................. [\u001b[32mPASS\u001b[0m in 0.43s]\n\u001b[0m15:43:52  53 of 57 START test unique_dim_students_student_id ............................. [RUN]\n\u001b[0m15:43:52  51 of 57 PASS unique_dim_payment_methods_payment_method_code ................... [\u001b[32mPASS\u001b[0m in 0.29s]\n\u001b[0m15:43:52  52 of 57 PASS unique_dim_payment_methods_payment_method_key .................... [\u001b[32mPASS\u001b[0m in 0.30s]\n\u001b[0m15:43:52  54 of 57 START test unique_dim_students_student_key ............................ [RUN]\n\u001b[0m15:43:52  55 of 57 START test unique_fct_canteen_transactions_transaction_id ............. [RUN]\n\u001b[0m15:43:52  56 of 57 START test unique_fct_canteen_transactions_transaction_key ............ [RUN]\n\u001b[0m15:43:52  56 of 57 PASS unique_fct_canteen_transactions_transaction_key .................. [\u001b[32mPASS\u001b[0m in 0.27s]\n\u001b[0m15:43:52  53 of 57 PASS unique_dim_students_student_id ................................... [\u001b[32mPASS\u001b[0m in 0.31s]\n\u001b[0m15:43:52  57 of 57 START test unique_stg_transactions_transaction_id ..................... [RUN]\n\u001b[0m15:43:52  54 of 57 PASS unique_dim_students_student_key .................................. [\u001b[32mPASS\u001b[0m in 0.36s]\n\u001b[0m15:43:52  55 of 57 PASS unique_fct_canteen_transactions_transaction_id ................... [\u001b[32mPASS\u001b[0m in 0.36s]\n\u001b[0m15:43:53  57 of 57 PASS unique_stg_transactions_transaction_id ........................... [\u001b[32mPASS\u001b[0m in 0.13s]\n\u001b[0m15:43:53  \n\u001b[0m15:43:53  Finished running 57 data tests in 0 hours 0 minutes and 7.01 seconds (7.01s).\n\u001b[0m15:43:53  \n\u001b[0m15:43:53  \u001b[32mCompleted successfully\u001b[0m\n\u001b[0m15:43:53  \n\u001b[0m15:43:53  Done. PASS=57 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=57"
+  },
+  "webhook_alert_evidence": null,
+  "postgres_experiment_db": {
+    "db_name": "warehouse_exp_db",
+    "staging_total_rows": 445,
+    "staging_batch_rows": 445,
+    "gold_fct_rows": 445,
+    "gold_distinct_txn_ids": 445,
+    "gold_agg_rows": 5
+  },
+  "postgres_production_db_verified_unchanged": {
+    "db_name": "warehouse_db",
+    "staging_total_rows": 96,
+    "staging_batch_rows": null,
+    "gold_fct_rows": 96,
+    "gold_distinct_txn_ids": 96,
+    "gold_agg_rows": 10
+  }
+}
