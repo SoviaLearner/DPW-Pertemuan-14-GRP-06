@@ -22,6 +22,8 @@ from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import re
+import subprocess
 import statistics
 import sys
 import time
@@ -69,6 +71,7 @@ MINIO_HOST_URL = "http://localhost:9000"
 MINIO_BUCKET = "campusflow"
 POSTGRES_HOST = "localhost"
 POSTGRES_PORT = 5432
+POSTGRES_CONTAINER_NAME = "campusflow-postgres"
 DAG_ID = "campusflow_canteen_e2e_dag"
 EXPERIMENT_DB_NAME = "warehouse_exp_db"
 
@@ -84,6 +87,39 @@ def _load_dotenv_map(env_path: Path = PROJECT_ROOT / ".env") -> Dict[str, str]:
         k, v = s.split("=", 1)
         vals[k.strip()] = v.strip()
     return vals
+
+
+def _resolve_postgres_endpoint(env_map: Dict[str, str]) -> Tuple[str, int]:
+    """Resolve the host endpoint used by the local full-stack runner.
+
+    The database listens on port 5432 inside Docker, but Docker Desktop may
+    publish it on another host port when 5432 is already occupied. An explicit
+    ``WAREHOUSE_DB_HOST_PORT``/``POSTGRES_HOST_PORT`` wins; otherwise inspect
+    the CampusFlow container and fall back to the historical default.
+    """
+    host = env_map.get("WAREHOUSE_DB_HOST", "localhost") or "localhost"
+    configured_port = env_map.get("WAREHOUSE_DB_HOST_PORT") or env_map.get("POSTGRES_HOST_PORT")
+    if configured_port:
+        return host, int(configured_port)
+
+    fallback_port = int(env_map.get("POSTGRES_PORT", str(POSTGRES_PORT)))
+    if host not in {"localhost", "127.0.0.1"}:
+        return host, fallback_port
+
+    try:
+        probe = subprocess.run(
+            ["docker", "port", POSTGRES_CONTAINER_NAME, "5432/tcp"],
+            capture_output=True,
+            text=True,
+            timeout=5,
+            check=False,
+        )
+        match = re.search(r":(\d+)\s*$", probe.stdout.strip())
+        if match:
+            return host, int(match.group(1))
+    except (OSError, subprocess.SubprocessError, ValueError):
+        pass
+    return host, fallback_port
 
 
 def _get_host_s3_client(env_map: Dict[str, str]):
@@ -121,9 +157,10 @@ def _query_postgres_counts(
     """Query PostgreSQL warehouse row counts (read-only verification)."""
     user = env_map.get("WAREHOUSE_DB_USER", "warehouse_user")
     password = env_map.get("WAREHOUSE_DB_PASSWORD", "warehouse_secret123")
+    db_host, db_port = _resolve_postgres_endpoint(env_map)
     conn = psycopg2.connect(
-        host=POSTGRES_HOST,
-        port=POSTGRES_PORT,
+        host=db_host,
+        port=db_port,
         dbname=db_name,
         user=user,
         password=password,

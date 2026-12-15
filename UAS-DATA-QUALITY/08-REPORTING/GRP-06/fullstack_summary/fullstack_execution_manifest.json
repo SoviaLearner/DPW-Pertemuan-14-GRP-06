@@ -1,0 +1,55 @@
+{
+  "group_id": "GRP-06",
+  "consolidated_at_utc": "2026-12-15T00:44:57Z",
+  "dataset_id": "DS-GRP-06",
+  "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
+  "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
+  "validation_runs_count": 25,
+  "fullstack_runs_count": 5,
+  "total_runs_count": 30,
+  "evaluation_valid": true,
+  "conservation_valid": true,
+  "modes_strictly_separated_in_statistics": true,
+  "operators": [
+    {
+      "member_id": "M1",
+      "machine_ids": [
+        "HOST-8332df50a8"
+      ],
+      "validation_runs": 7,
+      "fullstack_runs": 2
+    },
+    {
+      "member_id": "M2",
+      "machine_ids": [
+        "HOST-8332df50a8"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M3",
+      "machine_ids": [
+        "HOST-809a721743"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M4",
+      "machine_ids": [
+        "HOST-292eba2ea7"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    }
+  ],
+  "validation_output_dir": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06",
+  "fullstack_output_dir": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results_fullstack\\GRP-06",
+  "artifact_checksums": {
+    "validation_experiment_results_json": "f9b5c94f3df5e2e4ed9b05eeff4923df964bafadcd96b7a1dbcbb5f82d1b1e93",
+    "validation_experiment_summary_csv": "88b7893deed57cd9eab05b2ce5937385a9b562da33c7914f657135b3f264097a",
+    "fullstack_experiment_results_json": "89cf82fdc9800c373fa74313d7a389c2de37b2bca7789887dcd8e87731c292a2",
+    "fullstack_run_summary_csv": "3a2b8602108b02197cf4167b59a0c79d2cad4ba8353b16d7d75a3f8e02763d72"
+  }
+}

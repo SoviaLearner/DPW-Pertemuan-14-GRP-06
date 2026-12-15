@@ -86,10 +86,22 @@ REQUIRED_INDIVIDUAL_CHALLENGES: Tuple[str, ...] = (
 
 
 def compute_matrix_checksum(matrix_path: Path = LOCKED_MATRIX_PATH) -> Optional[str]:
-    """Return SHA-256 of the locked core experiment matrix, if present."""
+    """Return a stable SHA-256 for the locked core experiment matrix.
+
+    The matrix is a text contract. Windows editors may add a UTF-8 BOM or
+    convert LF line endings to CRLF without changing the JSON content. Those
+    byte-level differences must not make otherwise identical member runs
+    impossible to consolidate.
+    """
     if not matrix_path.exists():
         return None
-    return hashlib.sha256(matrix_path.read_bytes()).hexdigest()
+    matrix_text = matrix_path.read_text(encoding="utf-8-sig")
+    logical_text = matrix_text.replace("\r\n", "\n").replace("\r", "\n")
+    # Keep the repository's existing locked checksum stable (8da30c...).
+    # CRLF is the explicit canonical serialization; input BOM/line endings
+    # are ignored before hashing.
+    canonical_text = logical_text.replace("\n", "\r\n")
+    return hashlib.sha256(canonical_text.encode("utf-8")).hexdigest()
 
 
 def resolve_machine_id(explicit_machine_id: Optional[str] = None) -> str:
@@ -430,6 +442,9 @@ def merge_group_member_outputs(
         }
         for m_id, info in sorted(member_operator_map.items())
     ]
+    all_manifests = [entry[0] for entry in val_runs_seen.values()] + [entry[0] for entry in fs_runs_seen.values()]
+    evaluation_valid = all(bool(manifest.get("evaluation_valid")) for manifest in all_manifests)
+    conservation_valid = all(bool(manifest.get("conservation_valid")) for manifest in all_manifests)
 
     consolidation_manifest = {
         "group_id": group_id,
@@ -440,6 +455,8 @@ def merge_group_member_outputs(
         "validation_runs_count": len(ordered_val_results),
         "fullstack_runs_count": len(ordered_fs_results),
         "total_runs_count": len(ordered_val_results) + len(ordered_fs_results),
+        "evaluation_valid": evaluation_valid,
+        "conservation_valid": conservation_valid,
         "modes_strictly_separated_in_statistics": True,
         "operators": operators_list,
         "validation_output_dir": str(val_out_dir),

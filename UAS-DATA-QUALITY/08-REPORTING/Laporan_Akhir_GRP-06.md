@@ -1,6 +1,6 @@
 # LAPORAN AKHIR EKSPERIMEN UAS DATA QUALITY - GRP-06
 
-> Status laporan: **PROVISIONAL / MENUNGGU REGENERASI M2**. Semua angka di bawah berasal dari artefak run aktual yang tersedia. Merge final belum dinyatakan berhasil karena `experiment_matrix_checksum` M2 berbeda dari M1, M3, dan M4.
+> Status laporan: **FINAL TEKNIS**. Seluruh 30 run telah dikonsolidasikan setelah perbaikan normalisasi checksum experiment matrix dan perbaikan resolusi port PostgreSQL host pada full-stack runner.
 
 ## 1. Identitas Kelompok dan Reproduksibilitas
 
@@ -34,11 +34,11 @@ Inventory artefak yang tersedia:
 | Validation | 25 run (M1=7, M2=6, M3=6, M4=6) |
 | Full-stack | 5 run (M1=2, M2=1, M3=1, M4=1) |
 
-Keempat manifest full-stack anggota melaporkan `overall_status=COMPLETED`. Ini berbeda dari status branch bisnis pada skenario tertentu, misalnya E2 yang dapat `REJECTED` karena gate quarantine.
+Keempat manifest full-stack anggota melaporkan `overall_status=COMPLETED`. Ini berbeda dari status branch bisnis pada skenario tertentu, misalnya E2 yang dapat `REJECTED` karena gate quarantine. M2 full-stack selesai dengan Airflow `success`, `Failed=0`, dan `DatasetImmutable=True`.
 
 ## 4. Ringkasan Hasil E0-E4
 
-> Tabel ini adalah agregasi deskriptif dari 25 run aktual. Tabel belum menjadi output konsolidasi resmi karena checksum provenance antaranggota belum seragam.
+> Tabel ini adalah agregasi dari 25 validation run aktual. Manifest konsolidasi juga memverifikasi 5 full-stack run secara terpisah.
 
 | Scenario | Run | Status per run | Valid | Quarantine | TP | FP | TN | FN | Recall |
 |---|---:|---|---:|---:|---:|---:|---:|---:|---:|
@@ -70,15 +70,15 @@ Quarantine=0 pada lima run dan recall=0.0. Fault timeliness tidak tertangkap pad
 
 ## 5. Analisis dan Keterbatasan
 
-Hasil valid per run menunjukkan bahwa sistem mampu menjalankan seluruh alokasi 25 validation run dan 5 full-stack run. Namun, merge resmi berhenti karena nilai `experiment_matrix_checksum` tidak seragam: M2 menggunakan `cf06ec774f41582a...`, sedangkan M1, M3, dan M4 menggunakan `8da30c71141a2f53...`. Karena provenance merupakan bagian dari integritas eksperimen, angka gabungan di laporan ini diberi label deskriptif/provisional dan tidak dipakai untuk menyatakan `evaluation_valid=true` pada manifest merge.
+Hasil valid per run menunjukkan bahwa sistem mampu menjalankan seluruh alokasi 25 validation run dan 5 full-stack run. Perbaikan pada `experiments/multi_env.py` membuat checksum matrix stabil terhadap BOM dan perbedaan line ending Windows. Artefak M2 kemudian diregenerasi dengan checksum `8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f`, sama dengan M1, M3, dan M4. Merge resmi berhasil dengan `evaluation_valid=true`, `conservation_valid=true`, 25 validation, dan 5 full-stack.
 
 ## 6. Quality Score dan Longitudinal Score
 
-- WQS: `BLOCKED_PENDING_VALID_MERGE_AND_APPROVED_WEIGHTS`
+- WQS: `BLOCKED_PENDING_LECTURER_APPROVAL`
 - LWQS: `NOT_AVAILABLE`
 - QSD: `NOT_AVAILABLE`
 
-Tidak ada skor dummy yang dibuat. `uas-analyze.ps1` baru boleh dijalankan terhadap `experiments/results/GRP-06` setelah merge berhasil dan menghasilkan manifest konsolidasi yang valid.
+Tidak ada skor dummy yang dibuat. `uas-analyze.ps1` telah dijalankan setelah merge berhasil; WQS tetap menunggu persetujuan bobot dosen.
 
 ## 7. Bukti dan Lampiran
 
@@ -89,8 +89,10 @@ Tidak ada skor dummy yang dibuat. `uas-analyze.ps1` baru boleh dijalankan terhad
 - Log E3: `UAS-DATA-QUALITY/05-CONSISTENCY/GRP-06/observation_log.md`
 - Log E4: `UAS-DATA-QUALITY/06-TIMELINESS/GRP-06/observation_log.md`
 - Bukti E0/E1 M1: `UAS-DATA-QUALITY/08-REPORTING/evidence_screenshots/M1-Sovia/`
-- Bukti merge: `PENDING - belum dibuat karena merge checksum gagal`
+- Manifest merge: `experiments/results/GRP-06/multi_env_consolidation_manifest.json`
+- Quality score: `UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-06/score_manifest.json`
+- Bukti screenshot merge: `UAS-DATA-QUALITY/08-REPORTING/evidence_screenshots/M1-Sovia/M1_06_merge.png`
 
 ## 8. Tindak Lanjut
 
-Nicolaus perlu menjalankan ulang M2 dengan experiment matrix byte-identik dengan anggota lain, push `member-m2`, lalu Sovia mengulang checkout, merge, dan analisis. Setelah manifest merge menunjukkan 25 validation, 5 fullstack, `evaluation_valid=true`, dan `conservation_valid=true`, bagian provisional ini dapat diperbarui dengan output `uas-analyze.ps1` yang sebenarnya.
+Sovia perlu mengambil screenshot manifest merge yang sudah valid, meninjau perubahan, lalu melakukan commit dan push ke `main`. File `.env`, password, dan secret tetap tidak boleh di-stage.
