@@ -1,6 +1,6 @@
 {
   "group_id": "GRP-06",
-  "consolidated_at_utc": "2026-12-15T00:44:57Z",
+  "consolidated_at_utc": "2026-12-15T01:28:54Z",
   "dataset_id": "DS-GRP-06",
   "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
   "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
@@ -22,7 +22,7 @@
     {
       "member_id": "M2",
       "machine_ids": [
-        "HOST-8332df50a8"
+        "HOST-e0523e3a18"
       ],
       "validation_runs": 6,
       "fullstack_runs": 1
@@ -44,12 +44,12 @@
       "fullstack_runs": 1
     }
   ],
-  "validation_output_dir": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06",
-  "fullstack_output_dir": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results_fullstack\\GRP-06",
+  "validation_output_dir": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06",
+  "fullstack_output_dir": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results_fullstack\\GRP-06",
   "artifact_checksums": {
-    "validation_experiment_results_json": "f9b5c94f3df5e2e4ed9b05eeff4923df964bafadcd96b7a1dbcbb5f82d1b1e93",
-    "validation_experiment_summary_csv": "88b7893deed57cd9eab05b2ce5937385a9b562da33c7914f657135b3f264097a",
-    "fullstack_experiment_results_json": "89cf82fdc9800c373fa74313d7a389c2de37b2bca7789887dcd8e87731c292a2",
-    "fullstack_run_summary_csv": "3a2b8602108b02197cf4167b59a0c79d2cad4ba8353b16d7d75a3f8e02763d72"
+    "validation_experiment_results_json": "acfe8fc6257fa04abfa989252858d75a6e1681c72dc40d5857c8dee8089e9876",
+    "validation_experiment_summary_csv": "935388b8267e446c693233e5691bc1e47a9bc2542513f14c0d0d20e3731a93ee",
+    "fullstack_experiment_results_json": "96152228d3d6bedabaaec1035b01c227a19b0e1671f586de88d7d89fcbb58b71",
+    "fullstack_run_summary_csv": "ab3424499fa55744f7f9cd7b00e08786dd9067c5f2c4a5700651526e27c0bd5f"
   }
 }

@@ -11,14 +11,14 @@
   "environment_identity": {
     "group_id": "GRP-06",
     "member_id": "M2",
-    "machine_id": "HOST-8332df50a8",
-    "execution_id": "EXEC-GRP-06-FS-SCN-E2-COMP-R01-M2-fs_GRP-06_SCN-E2-COMP_r01_20261215T004058",
+    "machine_id": "HOST-e0523e3a18",
+    "execution_id": "EXEC-GRP-06-FS-SCN-E2-COMP-R01-M2-fs_GRP-06_SCN-E2-COMP_r01_20261214T232531",
     "execution_mode": "fullstack",
     "scenario_id": "SCN-E2-COMP",
     "repetition": 1,
     "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
     "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-    "execution_timestamp": "2026-12-15T00:40:58Z",
+    "execution_timestamp": "2026-12-14T23:25:31Z",
     "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
     "execution_status": "COMPLETED"
   },
@@ -27,8 +27,8 @@
   "fault_injection_seed": 467254552,
   "reference_time": "2026-11-27T20:00:00Z",
   "reference_time_basis": "derived_from_dataset_date(2026-11-27T20:00:00Z)",
-  "start_time": "2026-12-15T00:40:58Z",
-  "end_time": "2026-12-15T00:42:03Z",
+  "start_time": "2026-12-14T23:25:31Z",
+  "end_time": "2026-12-14T23:25:43Z",
   "execution_status": "COMPLETED",
   "input_record_count": 476,
   "valid_record_count": 425,
@@ -36,9 +36,9 @@
   "conservation_valid": true,
   "evaluation_valid": true,
   "fullstack_evidence_summary": {
-    "dag_run_id": "fs_GRP-06_SCN-E2-COMP_r01_20261215T004058",
+    "dag_run_id": "fs_GRP-06_SCN-E2-COMP_r01_20261214T232531",
     "airflow_state": "success",
-    "airflow_duration_seconds": 59.273,
+    "airflow_duration_seconds": 10.261,
     "latest_bronze_commit": null,
     "latest_silver_commit": null,
     "postgres_staging_batch_rows": 0,
@@ -46,6 +46,6 @@
     "dbt_test_pass": null,
     "dbt_test_fail": null,
     "webhook_alert_delivered": true,
-    "production_warehouse_db_rows": null
+    "production_warehouse_db_rows": 238
   }
 }

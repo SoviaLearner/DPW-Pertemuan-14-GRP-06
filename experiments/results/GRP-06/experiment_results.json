@@ -56,8 +56,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_01\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_01\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -303,8 +303,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_02\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_02\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -550,8 +550,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_03\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_03\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -797,8 +797,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_04\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_04\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -1044,8 +1044,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_05\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_05\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -1291,8 +1291,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_01\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_01\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 453,
@@ -1791,8 +1791,8 @@
       "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_02\\injected_dataset.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_02\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 451,
@@ -2265,26 +2265,26 @@
       "max_staleness_seconds": 86400,
       "batch_reference_time": "2026-11-27T20:00:00Z"
     },
-    "execution_started_at": "2026-12-15T00:37:57Z",
-    "execution_completed_at": "2026-12-15T00:37:57Z",
+    "execution_started_at": "2026-12-14T23:23:20Z",
+    "execution_completed_at": "2026-12-14T23:23:20Z",
     "output_locations": {
-      "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\ground_truth_manifest.json",
-      "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\injected_dataset.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\ground_truth_manifest.json",
+      "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\injected_dataset.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 455,
     "invalid_records": 45,
     "quarantine_rate_percent": 9.0,
-    "processing_duration_seconds": 0.013038,
-    "per_record_latency_ms": 0.026076,
+    "processing_duration_seconds": 0.004732,
+    "per_record_latency_ms": 0.009464,
     "ingestion_timestamps": {
-      "started_at": "2026-12-15T00:37:57Z",
-      "completed_at": "2026-12-15T00:37:57Z"
+      "started_at": "2026-12-14T23:23:20Z",
+      "completed_at": "2026-12-14T23:23:20Z"
     },
     "event_timestamps": {
       "min_event_ts": "2026-11-27T07:00:19Z",
@@ -2722,14 +2722,14 @@
     "environment_identity": {
       "group_id": "GRP-06",
       "member_id": "M2",
-      "machine_id": "HOST-8332df50a8",
-      "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R03-M2-20261215T003757",
+      "machine_id": "HOST-e0523e3a18",
+      "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R03-M2-20261214T232320",
       "execution_mode": "validation",
       "scenario_id": "SCN-E1-ACC",
       "repetition": 3,
       "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
       "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-      "execution_timestamp": "2026-12-15T00:37:57Z",
+      "execution_timestamp": "2026-12-14T23:23:20Z",
       "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
       "execution_status": "COMPLETED"
     }
@@ -2783,26 +2783,26 @@
       "max_staleness_seconds": 86400,
       "batch_reference_time": "2026-11-27T20:00:00Z"
     },
-    "execution_started_at": "2026-12-15T00:37:57Z",
-    "execution_completed_at": "2026-12-15T00:37:57Z",
+    "execution_started_at": "2026-12-14T23:23:20Z",
+    "execution_completed_at": "2026-12-14T23:23:20Z",
     "output_locations": {
-      "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\ground_truth_manifest.json",
-      "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\injected_dataset.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\ground_truth_manifest.json",
+      "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\injected_dataset.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 462,
     "invalid_records": 38,
     "quarantine_rate_percent": 7.6,
-    "processing_duration_seconds": 0.022751,
-    "per_record_latency_ms": 0.045502,
+    "processing_duration_seconds": 0.004433,
+    "per_record_latency_ms": 0.008866,
     "ingestion_timestamps": {
-      "started_at": "2026-12-15T00:37:57Z",
-      "completed_at": "2026-12-15T00:37:57Z"
+      "started_at": "2026-12-14T23:23:20Z",
+      "completed_at": "2026-12-14T23:23:20Z"
     },
     "event_timestamps": {
       "min_event_ts": "2026-11-27T07:00:19Z",
@@ -3303,14 +3303,14 @@
     "environment_identity": {
       "group_id": "GRP-06",
       "member_id": "M2",
-      "machine_id": "HOST-8332df50a8",
-      "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R04-M2-20261215T003757",
+      "machine_id": "HOST-e0523e3a18",
+      "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R04-M2-20261214T232320",
       "execution_mode": "validation",
       "scenario_id": "SCN-E1-ACC",
       "repetition": 4,
       "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
       "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-      "execution_timestamp": "2026-12-15T00:37:57Z",
+      "execution_timestamp": "2026-12-14T23:23:20Z",
       "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
       "execution_status": "COMPLETED"
     }
@@ -3364,26 +3364,26 @@
       "max_staleness_seconds": 86400,
       "batch_reference_time": "2026-11-27T20:00:00Z"
     },
-    "execution_started_at": "2026-12-15T00:37:57Z",
-    "execution_completed_at": "2026-12-15T00:37:57Z",
+    "execution_started_at": "2026-12-14T23:23:20Z",
+    "execution_completed_at": "2026-12-14T23:23:20Z",
     "output_locations": {
-      "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\ground_truth_manifest.json",
-      "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\injected_dataset.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\ground_truth_manifest.json",
+      "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\injected_dataset.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 455,
     "invalid_records": 45,
     "quarantine_rate_percent": 9.0,
-    "processing_duration_seconds": 0.03647,
-    "per_record_latency_ms": 0.07294,
+    "processing_duration_seconds": 0.004477,
+    "per_record_latency_ms": 0.008954,
     "ingestion_timestamps": {
-      "started_at": "2026-12-15T00:37:57Z",
-      "completed_at": "2026-12-15T00:37:57Z"
+      "started_at": "2026-12-14T23:23:20Z",
+      "completed_at": "2026-12-14T23:23:20Z"
     },
     "event_timestamps": {
       "min_event_ts": "2026-11-27T07:00:19Z",
@@ -3821,14 +3821,14 @@
     "environment_identity": {
       "group_id": "GRP-06",
       "member_id": "M2",
-      "machine_id": "HOST-8332df50a8",
-      "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R05-M2-20261215T003757",
+      "machine_id": "HOST-e0523e3a18",
+      "execution_id": "EXEC-GRP-06-VAL-SCN-E1-ACC-R05-M2-20261214T232320",
       "execution_mode": "validation",
       "scenario_id": "SCN-E1-ACC",
       "repetition": 5,
       "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
       "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-      "execution_timestamp": "2026-12-15T00:37:57Z",
+      "execution_timestamp": "2026-12-14T23:23:20Z",
       "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
       "execution_status": "COMPLETED"
     }
@@ -3882,26 +3882,26 @@
       "max_staleness_seconds": 86400,
       "batch_reference_time": "2026-11-27T20:00:00Z"
     },
-    "execution_started_at": "2026-12-15T00:37:57Z",
-    "execution_completed_at": "2026-12-15T00:37:57Z",
+    "execution_started_at": "2026-12-14T23:23:20Z",
+    "execution_completed_at": "2026-12-14T23:23:20Z",
     "output_locations": {
-      "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
-      "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\injected_dataset.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
+      "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\injected_dataset.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 476,
     "valid_records": 425,
     "invalid_records": 51,
     "quarantine_rate_percent": 10.7143,
-    "processing_duration_seconds": 0.016513,
-    "per_record_latency_ms": 0.034691,
+    "processing_duration_seconds": 0.0041,
+    "per_record_latency_ms": 0.008613,
     "ingestion_timestamps": {
-      "started_at": "2026-12-15T00:37:57Z",
-      "completed_at": "2026-12-15T00:37:57Z"
+      "started_at": "2026-12-14T23:23:20Z",
+      "completed_at": "2026-12-14T23:23:20Z"
     },
     "event_timestamps": {
       "min_event_ts": "2026-11-27T07:00:19Z",
@@ -4118,14 +4118,14 @@
     "environment_identity": {
       "group_id": "GRP-06",
       "member_id": "M2",
-      "machine_id": "HOST-8332df50a8",
-      "execution_id": "EXEC-GRP-06-VAL-SCN-E2-COMP-R01-M2-20261215T003757",
+      "machine_id": "HOST-e0523e3a18",
+      "execution_id": "EXEC-GRP-06-VAL-SCN-E2-COMP-R01-M2-20261214T232320",
       "execution_mode": "validation",
       "scenario_id": "SCN-E2-COMP",
       "repetition": 1,
       "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
       "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-      "execution_timestamp": "2026-12-15T00:37:57Z",
+      "execution_timestamp": "2026-12-14T23:23:20Z",
       "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
       "execution_status": "COMPLETED"
     }
@@ -4179,26 +4179,26 @@
       "max_staleness_seconds": 86400,
       "batch_reference_time": "2026-11-27T20:00:00Z"
     },
-    "execution_started_at": "2026-12-15T00:37:57Z",
-    "execution_completed_at": "2026-12-15T00:37:57Z",
+    "execution_started_at": "2026-12-14T23:23:20Z",
+    "execution_completed_at": "2026-12-14T23:23:20Z",
     "output_locations": {
-      "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\ground_truth_manifest.json",
-      "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\injected_dataset.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\ground_truth_manifest.json",
+      "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\injected_dataset.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 480,
     "valid_records": 425,
     "invalid_records": 55,
     "quarantine_rate_percent": 11.4583,
-    "processing_duration_seconds": 0.009428,
-    "per_record_latency_ms": 0.019642,
+    "processing_duration_seconds": 0.004143,
+    "per_record_latency_ms": 0.008631,
     "ingestion_timestamps": {
-      "started_at": "2026-12-15T00:37:57Z",
-      "completed_at": "2026-12-15T00:37:57Z"
+      "started_at": "2026-12-14T23:23:20Z",
+      "completed_at": "2026-12-14T23:23:20Z"
     },
     "event_timestamps": {
       "min_event_ts": "2026-11-27T07:00:19Z",
@@ -4407,14 +4407,14 @@
     "environment_identity": {
       "group_id": "GRP-06",
       "member_id": "M2",
-      "machine_id": "HOST-8332df50a8",
-      "execution_id": "EXEC-GRP-06-VAL-SCN-E2-COMP-R02-M2-20261215T003757",
+      "machine_id": "HOST-e0523e3a18",
+      "execution_id": "EXEC-GRP-06-VAL-SCN-E2-COMP-R02-M2-20261214T232320",
       "execution_mode": "validation",
       "scenario_id": "SCN-E2-COMP",
       "repetition": 2,
       "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
       "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-      "execution_timestamp": "2026-12-15T00:37:57Z",
+      "execution_timestamp": "2026-12-14T23:23:20Z",
       "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
       "execution_status": "COMPLETED"
     }
@@ -4468,26 +4468,26 @@
       "max_staleness_seconds": 86400,
       "batch_reference_time": "2026-11-27T20:00:00Z"
     },
-    "execution_started_at": "2026-12-15T00:37:58Z",
-    "execution_completed_at": "2026-12-15T00:37:58Z",
+    "execution_started_at": "2026-12-14T23:23:20Z",
+    "execution_completed_at": "2026-12-14T23:23:20Z",
     "output_locations": {
-      "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\ground_truth_manifest.json",
-      "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\injected_dataset.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\ground_truth_manifest.json",
+      "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\injected_dataset.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 477,
     "valid_records": 425,
     "invalid_records": 52,
     "quarantine_rate_percent": 10.9015,
-    "processing_duration_seconds": 0.007183,
-    "per_record_latency_ms": 0.015059,
+    "processing_duration_seconds": 0.004324,
+    "per_record_latency_ms": 0.009065,
     "ingestion_timestamps": {
-      "started_at": "2026-12-15T00:37:58Z",
-      "completed_at": "2026-12-15T00:37:58Z"
+      "started_at": "2026-12-14T23:23:20Z",
+      "completed_at": "2026-12-14T23:23:20Z"
     },
     "event_timestamps": {
       "min_event_ts": "2026-11-27T07:00:19Z",
@@ -4702,14 +4702,14 @@
     "environment_identity": {
       "group_id": "GRP-06",
       "member_id": "M2",
-      "machine_id": "HOST-8332df50a8",
-      "execution_id": "EXEC-GRP-06-VAL-SCN-E2-COMP-R03-M2-20261215T003757",
+      "machine_id": "HOST-e0523e3a18",
+      "execution_id": "EXEC-GRP-06-VAL-SCN-E2-COMP-R03-M2-20261214T232320",
       "execution_mode": "validation",
       "scenario_id": "SCN-E2-COMP",
       "repetition": 3,
       "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
       "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-      "execution_timestamp": "2026-12-15T00:37:57Z",
+      "execution_timestamp": "2026-12-14T23:23:20Z",
       "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
       "execution_status": "COMPLETED"
     }
@@ -4771,8 +4771,8 @@
       "injected_dataset": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_04\\injected_dataset.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_04\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 472,
     "valid_records": 425,
@@ -5076,8 +5076,8 @@
       "injected_dataset": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_05\\injected_dataset.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_05\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 475,
     "valid_records": 425,
@@ -5375,8 +5375,8 @@
       "injected_dataset": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_01\\injected_dataset.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_01\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -6298,8 +6298,8 @@
       "injected_dataset": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_02\\injected_dataset.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_02\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -7221,8 +7221,8 @@
       "injected_dataset": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_03\\injected_dataset.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_03\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -8144,8 +8144,8 @@
       "injected_dataset": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_04\\injected_dataset.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_04\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -9067,8 +9067,8 @@
       "injected_dataset": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E3-CONS\\run_05\\injected_dataset.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E3-CONS\\run_05\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E3-CONS\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -9990,8 +9990,8 @@
       "injected_dataset": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_01\\injected_dataset.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_01\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -10913,8 +10913,8 @@
       "injected_dataset": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_02\\injected_dataset.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_02\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -11836,8 +11836,8 @@
       "injected_dataset": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_03\\injected_dataset.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_03\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -12759,8 +12759,8 @@
       "injected_dataset": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_04\\injected_dataset.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_04\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,
@@ -13682,8 +13682,8 @@
       "injected_dataset": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_05\\injected_dataset.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_05\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-      "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+      "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv"
     },
     "input_records": 500,
     "valid_records": 500,

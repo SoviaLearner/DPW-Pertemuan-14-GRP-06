@@ -3,9 +3,9 @@
   "dataset_id": "DS-GRP-06",
   "source_dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
   "source_experiment_result_files": [
-    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json",
-    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_summary.csv",
-    "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\group_execution_summary.json"
+    "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json",
+    "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_summary.csv",
+    "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\group_execution_summary.json"
   ],
   "included_runs_count": 25,
   "excluded_runs_count": 0,
@@ -18,25 +18,25 @@
   "wqs_status": "BLOCKED_PENDING_LECTURER_APPROVAL",
   "lwqs_status": "NOT_AVAILABLE",
   "qsd_status": "NOT_AVAILABLE",
-  "generation_timestamp": "2026-12-15T00:45:03Z",
+  "generation_timestamp": "2026-12-15T01:29:01Z",
   "software_version": "campusflow-uas-task8.4.3",
   "generated_outputs": {
-    "statistical_summary_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\statistical_summary.json",
-    "scenario_statistics_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\scenario_statistics.csv",
-    "quality_score_results_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\quality_score_results.json",
-    "quality_score_summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\quality_score_summary.csv",
+    "statistical_summary_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\statistical_summary.json",
+    "scenario_statistics_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\scenario_statistics.csv",
+    "quality_score_results_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\quality_score_results.json",
+    "quality_score_summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\quality_score_summary.csv",
     "visualizations": {
-      "figures_dir": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures",
+      "figures_dir": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures",
       "generated_charts": {
         "scenario_comparison": {
-          "png": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\scenario_comparison.png",
-          "json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\scenario_comparison_data.json",
-          "csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\scenario_comparison_data.csv"
+          "png": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\scenario_comparison.png",
+          "json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\scenario_comparison_data.json",
+          "csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\scenario_comparison_data.csv"
         },
         "repetition_variation": {
-          "png": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\repetition_variation.png",
-          "json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\repetition_variation_data.json",
-          "csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\repetition_variation_data.csv"
+          "png": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\repetition_variation.png",
+          "json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\repetition_variation_data.json",
+          "csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\UAS-DATA-QUALITY\\07-QUALITY-SCORE\\GRP-06\\figures\\repetition_variation_data.csv"
         }
       },
       "skipped_charts": {
@@ -54,7 +54,7 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_01\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_01\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E0-BASE",
@@ -64,7 +64,7 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_02\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_02\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E0-BASE",
@@ -74,7 +74,7 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_03\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_03\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E0-BASE",
@@ -84,7 +84,7 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_04\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_04\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E0-BASE",
@@ -94,7 +94,7 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_05\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_05\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E0-BASE\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E1-ACC",
@@ -104,7 +104,7 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_01\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_01\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E1-ACC",
@@ -114,67 +114,67 @@
       "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_02\\ground_truth_manifest.json",
       "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_02\\valid_output.json",
       "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M1\\results\\GRP-06\\SCN-E1-ACC\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E1-ACC",
       "run_number": 3,
       "batch_id": "BATCH-GRP-06-SCN-E1-ACC-R03",
       "input_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\ground_truth_manifest.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\ground_truth_manifest.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_03\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E1-ACC",
       "run_number": 4,
       "batch_id": "BATCH-GRP-06-SCN-E1-ACC-R04",
       "input_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\ground_truth_manifest.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\ground_truth_manifest.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_04\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E1-ACC",
       "run_number": 5,
       "batch_id": "BATCH-GRP-06-SCN-E1-ACC-R05",
       "input_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\ground_truth_manifest.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\ground_truth_manifest.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E1-ACC\\run_05\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E2-COMP",
       "run_number": 1,
       "batch_id": "BATCH-GRP-06-SCN-E2-COMP-R01",
       "input_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_01\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E2-COMP",
       "run_number": 2,
       "batch_id": "BATCH-GRP-06-SCN-E2-COMP-R02",
       "input_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\ground_truth_manifest.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\ground_truth_manifest.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_02\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E2-COMP",
       "run_number": 3,
       "batch_id": "BATCH-GRP-06-SCN-E2-COMP-R03",
       "input_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
-      "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\ground_truth_manifest.json",
-      "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\valid_output.json",
-      "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\ground_truth_manifest.json",
+      "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\valid_output.json",
+      "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results\\GRP-06\\SCN-E2-COMP\\run_03\\quarantine_output.json",
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E2-COMP",
@@ -184,7 +184,7 @@
       "ground_truth_manifest": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_04\\ground_truth_manifest.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_04\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E2-COMP",
@@ -194,7 +194,7 @@
       "ground_truth_manifest": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_05\\ground_truth_manifest.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_05\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E2-COMP\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E3-CONS",
@@ -204,7 +204,7 @@
       "ground_truth_manifest": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_01\\ground_truth_manifest.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_01\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E3-CONS",
@@ -214,7 +214,7 @@
       "ground_truth_manifest": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_02\\ground_truth_manifest.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_02\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E3-CONS",
@@ -224,7 +224,7 @@
       "ground_truth_manifest": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_03\\ground_truth_manifest.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_03\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E3-CONS",
@@ -234,7 +234,7 @@
       "ground_truth_manifest": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_04\\ground_truth_manifest.json",
       "valid_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_04\\valid_output.json",
       "quarantine_output": "D:\\MK5 Data Processing Workflow\\DPW-Pertemuan-14-GRP-06\\member_M3\\results\\GRP-06\\SCN-E3-CONS\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E3-CONS",
@@ -244,7 +244,7 @@
       "ground_truth_manifest": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E3-CONS\\run_05\\ground_truth_manifest.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E3-CONS\\run_05\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E3-CONS\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E4-TIME",
@@ -254,7 +254,7 @@
       "ground_truth_manifest": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_01\\ground_truth_manifest.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_01\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_01\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E4-TIME",
@@ -264,7 +264,7 @@
       "ground_truth_manifest": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_02\\ground_truth_manifest.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_02\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_02\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E4-TIME",
@@ -274,7 +274,7 @@
       "ground_truth_manifest": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_03\\ground_truth_manifest.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_03\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_03\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E4-TIME",
@@ -284,7 +284,7 @@
       "ground_truth_manifest": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_04\\ground_truth_manifest.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_04\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_04\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     },
     {
       "scenario_id": "SCN-E4-TIME",
@@ -294,7 +294,7 @@
       "ground_truth_manifest": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_05\\ground_truth_manifest.json",
       "valid_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_05\\valid_output.json",
       "quarantine_output": "C:\\Users\\LENOVO\\Documents\\SDT\\Data Processing Workflow\\UAS\\DPW-Pertemuan-14-GRP-06\\member_M4\\results\\GRP-06\\SCN-E4-TIME\\run_05\\quarantine_output.json",
-      "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\results\\GRP-06\\experiment_results.json"
+      "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\results\\GRP-06\\experiment_results.json"
     }
   ]
 }

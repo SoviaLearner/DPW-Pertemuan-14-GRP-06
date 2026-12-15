@@ -3,7 +3,7 @@
   "dataset_id": "DS-GRP-06",
   "dataset_checksum_sha256": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
   "formula_version": "peixoto2025-v1",
-  "config_path": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\experiments\\configs\\quality_score_config.json",
+  "config_path": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\_grp06_merge_tmp\\experiments\\configs\\quality_score_config.json",
   "config_sha256": "5a3a08de4376576ea600b823c8d5703f83b862e36cc6aa5f53eecd67e097eb6a",
   "config_approval_status": "PENDING_LECTURER_APPROVAL",
   "wqs_status": "BLOCKED_PENDING_LECTURER_APPROVAL",

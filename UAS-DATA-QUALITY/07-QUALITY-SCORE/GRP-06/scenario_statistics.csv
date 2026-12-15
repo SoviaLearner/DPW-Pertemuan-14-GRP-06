@@ -31,8 +31,8 @@ GRP-06,SCN-E1-ACC,E1,validator_performance,specificity_tnr,5,1.0,0.0,1.0,1.0,1.0
 GRP-06,SCN-E1-ACC,E1,validator_performance,false_positive_rate,5,0.0,0.0,0.0,0.0,0.0,sample_std_ddof_1
 GRP-06,SCN-E1-ACC,E1,validator_performance,detection_rate,5,0.59734,0.055279,0.5067,0.6533,0.6,sample_std_ddof_1
 GRP-06,SCN-E1-ACC,E1,validator_performance,quarantine_rate_percent,5,8.96,0.829458,7.6,9.8,9.0,sample_std_ddof_1
-GRP-06,SCN-E1-ACC,E1,validator_performance,processing_duration_seconds,5,0.021798,0.00891,0.013038,0.03647,0.019111,sample_std_ddof_1
-GRP-06,SCN-E1-ACC,E1,validator_performance,per_record_latency_ms,5,0.043597,0.017821,0.026076,0.07294,0.038222,sample_std_ddof_1
+GRP-06,SCN-E1-ACC,E1,validator_performance,processing_duration_seconds,5,0.010075,0.007588,0.004433,0.019111,0.004732,sample_std_ddof_1
+GRP-06,SCN-E1-ACC,E1,validator_performance,per_record_latency_ms,5,0.02015,0.015176,0.008866,0.038222,0.009464,sample_std_ddof_1
 GRP-06,SCN-E2-COMP,E2,data_quality_dimension,completeness_rate,5,0.952,0.005831,0.944,0.96,0.952,sample_std_ddof_1
 GRP-06,SCN-E2-COMP,E2,data_quality_dimension,content_completeness_ratio,5,0.892884,0.005469,0.885417,0.900424,0.892857,sample_std_ddof_1
 GRP-06,SCN-E2-COMP,E2,data_quality_dimension,eq7_completeness_ratio,5,0.85,0.0,0.85,0.85,0.85,sample_std_ddof_1
@@ -48,8 +48,8 @@ GRP-06,SCN-E2-COMP,E2,validator_performance,specificity_tnr,5,1.0,0.0,1.0,1.0,1.
 GRP-06,SCN-E2-COMP,E2,validator_performance,false_positive_rate,5,0.0,0.0,0.0,0.0,0.0,sample_std_ddof_1
 GRP-06,SCN-E2-COMP,E2,validator_performance,detection_rate,5,1.0,0.0,1.0,1.0,1.0,sample_std_ddof_1
 GRP-06,SCN-E2-COMP,E2,validator_performance,quarantine_rate_percent,5,10.7116,0.546919,9.9576,11.4583,10.7143,sample_std_ddof_1
-GRP-06,SCN-E2-COMP,E2,validator_performance,processing_duration_seconds,5,0.015499,0.007277,0.007183,0.024955,0.016513,sample_std_ddof_1
-GRP-06,SCN-E2-COMP,E2,validator_performance,per_record_latency_ms,5,0.032613,0.015414,0.015059,0.052537,0.034691,sample_std_ddof_1
+GRP-06,SCN-E2-COMP,E2,validator_performance,processing_duration_seconds,5,0.011388,0.01005,0.0041,0.024955,0.004324,sample_std_ddof_1
+GRP-06,SCN-E2-COMP,E2,validator_performance,per_record_latency_ms,5,0.023997,0.021237,0.008613,0.052537,0.009065,sample_std_ddof_1
 GRP-06,SCN-E3-CONS,E3,data_quality_dimension,completeness_rate,5,1.0,0.0,1.0,1.0,1.0,sample_std_ddof_1
 GRP-06,SCN-E3-CONS,E3,data_quality_dimension,content_completeness_ratio,5,1.0,0.0,1.0,1.0,1.0,sample_std_ddof_1
 GRP-06,SCN-E3-CONS,E3,data_quality_dimension,eq7_completeness_ratio,5,1.0,0.0,1.0,1.0,1.0,sample_std_ddof_1

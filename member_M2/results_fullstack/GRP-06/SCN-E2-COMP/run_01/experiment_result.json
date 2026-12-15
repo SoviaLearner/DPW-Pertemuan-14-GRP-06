@@ -47,24 +47,24 @@
     "max_staleness_seconds": 86400,
     "batch_reference_time": "2026-11-27T20:00:00Z"
   },
-  "execution_started_at": "2026-12-15T00:40:58Z",
-  "execution_completed_at": "2026-12-15T00:42:03Z",
+  "execution_started_at": "2026-12-14T23:25:31Z",
+  "execution_completed_at": "2026-12-14T23:25:43Z",
   "output_locations": {
-    "input_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
-    "ground_truth_manifest": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
-    "injected_dataset": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\injected_dataset.json",
-    "valid_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\valid_output.json",
-    "quarantine_output": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\quarantine_output.json",
-    "fullstack_pipeline_evidence": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\fullstack_pipeline_evidence.json",
-    "result_json": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\experiment_result.json",
-    "summary_csv": "C:\\Semester5-SDT\\Data Workflow\\DPW-14\\member_M2\\results_fullstack\\GRP-06\\experiment_summary.csv"
+    "input_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-06\\GRP-06_DS-GRP-06.csv",
+    "ground_truth_manifest": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
+    "injected_dataset": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\injected_dataset.json",
+    "valid_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\valid_output.json",
+    "quarantine_output": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\quarantine_output.json",
+    "fullstack_pipeline_evidence": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\fullstack_pipeline_evidence.json",
+    "result_json": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\SCN-E2-COMP\\run_01\\experiment_result.json",
+    "summary_csv": "C:\\Coding SDT\\VS Code\\Python\\Semester 5\\Data Processing Workflow\\DPW-Pertemuan-14\\member_M2\\results_fullstack\\GRP-06\\experiment_summary.csv"
   },
   "input_records": 476,
   "valid_records": 425,
   "invalid_records": 51,
   "quarantine_rate_percent": 10.7143,
-  "processing_duration_seconds": 59.273,
-  "per_record_latency_ms": 124.523109,
+  "processing_duration_seconds": 10.261,
+  "per_record_latency_ms": 21.556723,
   "event_timestamps": {
     "min_event_ts": "2026-11-27T07:00:19Z",
     "max_event_ts": "2026-11-27T19:59:27Z"
@@ -106,7 +106,7 @@
     "external_pipeline_logs": {
       "execution_mode": "fullstack",
       "live_fullstack_executed": true,
-      "airflow_dag_run_id": "fs_GRP-06_SCN-E2-COMP_r01_20261215T004058",
+      "airflow_dag_run_id": "fs_GRP-06_SCN-E2-COMP_r01_20261214T232531",
       "airflow_state": "success",
       "generation_seed": 202601,
       "reference_time": "2026-11-27T20:00:00Z"
@@ -237,14 +237,14 @@
   "environment_identity": {
     "group_id": "GRP-06",
     "member_id": "M2",
-    "machine_id": "HOST-8332df50a8",
-    "execution_id": "EXEC-GRP-06-FS-SCN-E2-COMP-R01-M2-fs_GRP-06_SCN-E2-COMP_r01_20261215T004058",
+    "machine_id": "HOST-e0523e3a18",
+    "execution_id": "EXEC-GRP-06-FS-SCN-E2-COMP-R01-M2-fs_GRP-06_SCN-E2-COMP_r01_20261214T232531",
     "execution_mode": "fullstack",
     "scenario_id": "SCN-E2-COMP",
     "repetition": 1,
     "dataset_checksum": "8ad1bc9822c99614f1385cd2797dfb633ac3ab2c39569d1ae66bbee3ff30ac42",
     "experiment_matrix_checksum": "8da30c71141a2f53b83c30134175bc3a9ca253d123e104c39ba4c7cc17467e3f",
-    "execution_timestamp": "2026-12-15T00:40:58Z",
+    "execution_timestamp": "2026-12-14T23:25:31Z",
     "pipeline_version": "campusflow-uas-v1.1.0-multi-env",
     "execution_status": "COMPLETED"
   }
